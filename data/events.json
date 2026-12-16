@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T14:06:03.203Z",
+  "updatedAt": "2026-12-16T08:40:36.160Z",
   "events": [
     {
       "id": "fim-superenduro-fim-superenduro-gp-of-germany-2027-01-09t12-00-00-05-00",
@@ -172,6 +172,23 @@
       "sourceUrl": "https://www.supermotocross.com/schedule/"
     },
     {
+      "id": "gncc-racing-talladega-2027-02-27t09-00-00-05-00",
+      "name": "Talladega",
+      "round": "Round 1",
+      "series": "GNCC Racing",
+      "date": "2027-02-27T09:00:00-05:00",
+      "firstGate": "2027-02-27T09:00:00-05:00",
+      "where": "Talladega · Lincoln, AL",
+      "status": "live",
+      "provider": "RacerTV",
+      "watchUrl": "https://gnccracing.com/broadcasts",
+      "highlightsUrl": "https://www.youtube.com/@GNCCRacing",
+      "priority": 1,
+      "sourceUrl": "https://gnccracing.com/event/talladega-gncc",
+      "liveStart": "2027-02-27T09:00:00-05:00",
+      "liveEnd": "2027-03-28T15:00:00-04:00"
+    },
+    {
       "id": "fim-superenduro-fim-superenduro-gp-of-france-2027-02-27t12-00-00-05-00",
       "name": "FIM SuperEnduro GP of France",
       "round": "Round 6",
@@ -201,6 +218,23 @@
       "highlightsUrl": "https://www.youtube.com/@SupercrossLive",
       "priority": 1,
       "sourceUrl": "https://www.supermotocross.com/schedule/"
+    },
+    {
+      "id": "gncc-racing-wild-boar-2027-03-06t08-00-00-05-00",
+      "name": "Wild Boar",
+      "round": "Round 2",
+      "series": "GNCC Racing",
+      "date": "2027-03-06T08:00:00-05:00",
+      "firstGate": "2027-03-06T08:00:00-05:00",
+      "where": "Hog Waller · Palatka, FL",
+      "status": "live",
+      "provider": "RacerTV",
+      "watchUrl": "https://gnccracing.com/broadcasts",
+      "highlightsUrl": "https://www.youtube.com/@GNCCRacing",
+      "priority": 1,
+      "sourceUrl": "https://gnccracing.com/event/wild-boar",
+      "liveStart": "2027-03-06T08:00:00-05:00",
+      "liveEnd": "2027-03-07T18:00:00-05:00"
     },
     {
       "id": "fim-superenduro-fim-superenduro-gp-of-united-kingdom-2027-03-06t12-00-00-05-00",
@@ -249,6 +283,23 @@
       "sourceUrl": "https://www.supermotocross.com/schedule/"
     },
     {
+      "id": "gncc-racing-camp-coker-bullet-2027-03-20t08-00-00-04-00",
+      "name": "Camp Coker Bullet",
+      "round": "Round 3",
+      "series": "GNCC Racing",
+      "date": "2027-03-20T08:00:00-04:00",
+      "firstGate": "2027-03-20T08:00:00-04:00",
+      "where": "Moree's Sportsman's Preserve · Society Hill, SC",
+      "status": "live",
+      "provider": "RacerTV",
+      "watchUrl": "https://gnccracing.com/broadcasts",
+      "highlightsUrl": "https://www.youtube.com/@GNCCRacing",
+      "priority": 1,
+      "sourceUrl": "https://gnccracing.com/event/coker-morees-hunting-preseve",
+      "liveStart": "2027-03-20T08:00:00-04:00",
+      "liveEnd": "2027-03-21T18:30:00-04:00"
+    },
+    {
       "id": "fim-superenduro-fim-superenduro-gp-of-puerto-rico-2027-03-20t12-00-00-04-00",
       "name": "FIM SuperEnduro GP of Puerto Rico",
       "round": "Round 8",
@@ -278,6 +329,23 @@
       "highlightsUrl": "https://www.youtube.com/@SupercrossLive",
       "priority": 1,
       "sourceUrl": "https://www.supermotocross.com/schedule/"
+    },
+    {
+      "id": "gncc-racing-big-buck-2027-04-03t08-00-00-04-00",
+      "name": "Big Buck",
+      "round": "Round 4",
+      "series": "GNCC Racing",
+      "date": "2027-04-03T08:00:00-04:00",
+      "firstGate": "2027-04-03T08:00:00-04:00",
+      "where": "Big Buck Farm · Union, SC",
+      "status": "live",
+      "provider": "RacerTV",
+      "watchUrl": "https://gnccracing.com/broadcasts",
+      "highlightsUrl": "https://www.youtube.com/@GNCCRacing",
+      "priority": 1,
+      "sourceUrl": "https://gnccracing.com/event/big-buck",
+      "liveStart": "2027-04-03T08:00:00-04:00",
+      "liveEnd": "2027-04-04T17:30:00-04:00"
     },
     {
       "id": "supermotocross-ama-supercross-round-12-2027-04-03t19-00-00-04-00",
@@ -310,6 +378,23 @@
       "sourceUrl": "https://www.supermotocross.com/schedule/"
     },
     {
+      "id": "gncc-racing-the-dukes-2027-04-17t05-00-00-04-00",
+      "name": "The Dukes",
+      "round": "Round 5",
+      "series": "GNCC Racing",
+      "date": "2027-04-17T05:00:00-04:00",
+      "firstGate": "2027-04-17T05:00:00-04:00",
+      "where": "Mine Made Adventure Park · Leburn, KY",
+      "status": "live",
+      "provider": "RacerTV",
+      "watchUrl": "https://gnccracing.com/broadcasts",
+      "highlightsUrl": "https://www.youtube.com/@GNCCRacing",
+      "priority": 1,
+      "sourceUrl": "https://gnccracing.com/event/the-duke",
+      "liveStart": "2027-04-17T05:00:00-04:00",
+      "liveEnd": "2027-04-18T14:00:00-04:00"
+    },
+    {
       "id": "supermotocross-ama-supercross-round-14-2027-04-17t19-00-00-04-00",
       "name": "AMA Supercross Round 14",
       "round": "Round 14",
@@ -338,6 +423,23 @@
       "highlightsUrl": "https://www.youtube.com/@SupercrossLive",
       "priority": 1,
       "sourceUrl": "https://www.supermotocross.com/schedule/"
+    },
+    {
+      "id": "gncc-racing-hoosier-2027-05-01t08-00-00-04-00",
+      "name": "Hoosier",
+      "round": "Round 6",
+      "series": "GNCC Racing",
+      "date": "2027-05-01T08:00:00-04:00",
+      "firstGate": "2027-05-01T08:00:00-04:00",
+      "where": "Ironman Raceway · Crawfordsville, IN",
+      "status": "live",
+      "provider": "RacerTV",
+      "watchUrl": "https://gnccracing.com/broadcasts",
+      "highlightsUrl": "https://www.youtube.com/@GNCCRacing",
+      "priority": 1,
+      "sourceUrl": "https://gnccracing.com/event/hoosier",
+      "liveStart": "2027-05-01T08:00:00-04:00",
+      "liveEnd": "2027-05-02T17:00:00-04:00"
     },
     {
       "id": "supermotocross-ama-supercross-round-16-2027-05-08t17-00-00-06-00",
@@ -370,6 +472,23 @@
       "sourceUrl": "https://www.supermotocross.com/schedule/"
     },
     {
+      "id": "gncc-racing-buckwheat-100-2027-05-22t09-00-00-04-00",
+      "name": "Buckwheat 100",
+      "round": "Round 7",
+      "series": "GNCC Racing",
+      "date": "2027-05-22T09:00:00-04:00",
+      "firstGate": "2027-05-22T09:00:00-04:00",
+      "where": "CJ Raceway · Newburg, WV",
+      "status": "live",
+      "provider": "RacerTV",
+      "watchUrl": "https://gnccracing.com/broadcasts",
+      "highlightsUrl": "https://www.youtube.com/@GNCCRacing",
+      "priority": 1,
+      "sourceUrl": "https://gnccracing.com/event/cj-raceway-gncc",
+      "liveStart": "2027-05-22T09:00:00-04:00",
+      "liveEnd": "2027-05-23T17:00:00-04:00"
+    },
+    {
       "id": "pro-motocross-pro-motocross-round-1-2027-05-29t12-00-00-04-00",
       "name": "Pro Motocross Round 1",
       "round": "Round 1",
@@ -383,6 +502,23 @@
       "highlightsUrl": "https://www.youtube.com/@ProMotocross",
       "priority": 1,
       "sourceUrl": "https://www.supermotocross.com/schedule/"
+    },
+    {
+      "id": "gncc-racing-watkins-glen-international-2027-06-05t11-55-00-04-00",
+      "name": "Watkins Glen International",
+      "round": "Round 8",
+      "series": "GNCC Racing",
+      "date": "2027-06-05T11:55:00-04:00",
+      "firstGate": "2027-06-05T11:55:00-04:00",
+      "where": "Watkins Glen International · Watkins Glen, NY",
+      "status": "live",
+      "provider": "RacerTV",
+      "watchUrl": "https://gnccracing.com/broadcasts",
+      "highlightsUrl": "https://www.youtube.com/@GNCCRacing",
+      "priority": 1,
+      "sourceUrl": "https://gnccracing.com/event/rd-8-watkins-glen-international",
+      "liveStart": "2027-06-05T11:55:00-04:00",
+      "liveEnd": "2027-06-06T11:55:00-04:00"
     },
     {
       "id": "pro-motocross-pro-motocross-round-2-2027-06-05t12-00-00-04-00",
@@ -430,6 +566,23 @@
       "sourceUrl": "https://www.supermotocross.com/schedule/"
     },
     {
+      "id": "gncc-racing-snowshoe-2027-06-26t09-00-00-04-00",
+      "name": "Snowshoe",
+      "round": "Round 9",
+      "series": "GNCC Racing",
+      "date": "2027-06-26T09:00:00-04:00",
+      "firstGate": "2027-06-26T09:00:00-04:00",
+      "where": "Snowshoe Mountain Resort · Snowshoe, WV",
+      "status": "live",
+      "provider": "RacerTV",
+      "watchUrl": "https://gnccracing.com/broadcasts",
+      "highlightsUrl": "https://www.youtube.com/@GNCCRacing",
+      "priority": 1,
+      "sourceUrl": "https://gnccracing.com/event/snowshoe",
+      "liveStart": "2027-06-26T09:00:00-04:00",
+      "liveEnd": "2027-06-27T17:30:00-04:00"
+    },
+    {
       "id": "pro-motocross-pro-motocross-round-5-2027-07-03t12-00-00-04-00",
       "name": "Pro Motocross Round 5",
       "round": "Round 5",
@@ -443,6 +596,23 @@
       "highlightsUrl": "https://www.youtube.com/@ProMotocross",
       "priority": 1,
       "sourceUrl": "https://www.supermotocross.com/schedule/"
+    },
+    {
+      "id": "gncc-racing-the-john-penton-2027-07-10t09-00-00-04-00",
+      "name": "The John Penton",
+      "round": "Round 10",
+      "series": "GNCC Racing",
+      "date": "2027-07-10T09:00:00-04:00",
+      "firstGate": "2027-07-10T09:00:00-04:00",
+      "where": "Sunday Creek Raceway · Millfield, OH",
+      "status": "live",
+      "provider": "RacerTV",
+      "watchUrl": "https://gnccracing.com/broadcasts",
+      "highlightsUrl": "https://www.youtube.com/@GNCCRacing",
+      "priority": 1,
+      "sourceUrl": "https://gnccracing.com/event/john-penton",
+      "liveStart": "2027-07-10T09:00:00-04:00",
+      "liveEnd": "2027-07-11T17:30:00-04:00"
     },
     {
       "id": "pro-motocross-pro-motocross-round-6-2027-07-10t12-00-00-04-00",
@@ -533,6 +703,57 @@
       "highlightsUrl": "https://www.youtube.com/@ProMotocross",
       "priority": 1,
       "sourceUrl": "https://www.supermotocross.com/schedule/"
+    },
+    {
+      "id": "gncc-racing-tba-2027-09-25t16-45-00-04-00",
+      "name": "TBA",
+      "round": "Round 11",
+      "series": "GNCC Racing",
+      "date": "2027-09-25T16:45:00-04:00",
+      "firstGate": "2027-09-25T16:45:00-04:00",
+      "where": "TBA · TBA",
+      "status": "live",
+      "provider": "RacerTV",
+      "watchUrl": "https://gnccracing.com/broadcasts",
+      "highlightsUrl": "https://www.youtube.com/@GNCCRacing",
+      "priority": 1,
+      "sourceUrl": "https://gnccracing.com/event/gncc-tba",
+      "liveStart": "2027-09-25T16:45:00-04:00",
+      "liveEnd": "2027-09-26T16:45:00-04:00"
+    },
+    {
+      "id": "gncc-racing-mason-dixon-2027-10-09t09-00-00-04-00",
+      "name": "Mason-Dixon",
+      "round": "Round 12",
+      "series": "GNCC Racing",
+      "date": "2027-10-09T09:00:00-04:00",
+      "firstGate": "2027-10-09T09:00:00-04:00",
+      "where": "Mathews Farm · Mount Morris, PA",
+      "status": "live",
+      "provider": "RacerTV",
+      "watchUrl": "https://gnccracing.com/broadcasts",
+      "highlightsUrl": "https://www.youtube.com/@GNCCRacing",
+      "priority": 1,
+      "sourceUrl": "https://gnccracing.com/event/mason-dixon",
+      "liveStart": "2027-10-09T09:00:00-04:00",
+      "liveEnd": "2027-10-10T13:00:00-04:00"
+    },
+    {
+      "id": "gncc-racing-ironman-2027-10-23t09-00-00-04-00",
+      "name": "Ironman",
+      "round": "Round 13",
+      "series": "GNCC Racing",
+      "date": "2027-10-23T09:00:00-04:00",
+      "firstGate": "2027-10-23T09:00:00-04:00",
+      "where": "Ironman Raceway · Crawfordsville, IN",
+      "status": "live",
+      "provider": "RacerTV",
+      "watchUrl": "https://gnccracing.com/broadcasts",
+      "highlightsUrl": "https://www.youtube.com/@GNCCRacing",
+      "priority": 1,
+      "sourceUrl": "https://gnccracing.com/event/ironman",
+      "liveStart": "2027-10-23T09:00:00-04:00",
+      "liveEnd": "2027-10-24T17:30:00-04:00"
     }
   ]
 }
